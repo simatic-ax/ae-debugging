@@ -5,7 +5,9 @@ PROGRAM FuncProgram
 
     VAR
         localInt : INT;
+        myFBWithStatic : FBWithStaticVariable;
     END_VAR
 
     GlobalInt := OuterNamespace.MyFunction(GlobalInt, localInt);
+    myFBWithStatic();
 END_PROGRAM
