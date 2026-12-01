@@ -5,3 +5,4 @@ obj
 MonitorData.json
 *.bak
 /.vs
+out
