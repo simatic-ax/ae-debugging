@@ -2,7 +2,7 @@
 
 ## Description
 
-This application example is used within the documentation of SIMATIC AX to demonstrate the capabilities of the `sdb` (Simatic AX Debugger).
+This application example is used within the documentation of SIMATIC AX to demonstrate the capabilities of the `s7-sdb` (Simatic AX Debugger).
 
 ## How To
 

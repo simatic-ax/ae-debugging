@@ -1,12 +1,7 @@
 name: "ae-debugging"
-version: 2.0.0
+version: 3.0.0
 type: app
-targets:
-  - "1500"
 catalogs:
-  "@ax/simatic-ax": 2510.22.0
+  "@ax-as/s7-catalog": 2610.1.0
 devDependencies:
-  "@ax/sdk": 2510.22.0
-variables:
-  APAX_BUILD_ARGS:
-    - "--debug"
+  "@ax-as/s7-sdk": 2610.1.0

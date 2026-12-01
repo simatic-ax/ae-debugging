@@ -6,19 +6,19 @@
         {
             "label": "Build",
             "type": "shell",
-            "command": "apax build",
+            "command": "apax make",
             "problemMatcher": []
         },
         {
             "label": "Download to PLC",
             "type": "shell",
-            "command": "apax sld load --target 192.168.0.1 --input ./bin/1500 --password superSecurePassword1337 --certificate ./ax-sdb-example.cer --restart --accept-security-disclaimer",
+            "command": "apax sld load --target 192.168.0.1 --input ./out/default/s7 --password superSecurePassword1337 --certificate ./ax-sdb-example.cer --restart --accept-security-disclaimer",
             "problemMatcher": []
         },
         {
             "label": "Build & Download",
             "type": "shell",
-            "command": "apax build; apax sld load --target 192.168.0.1 --input ./bin/1500 --password superSecurePassword1337 --certificate ./ax-sdb-example.cer --restart --accept-security-disclaimer",
+            "command": "apax make; apax sld load --target 192.168.0.1 --input ./out/default/s7 --password superSecurePassword1337 --certificate ./ax-sdb-example.cer --restart --accept-security-disclaimer",
             "problemMatcher": []
         },
         {
