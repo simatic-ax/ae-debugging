@@ -7,10 +7,10 @@
     "name": "ae-debugging",
     "version": "2.0.0",
     "devDependencies": {
-      "@ax/sdk": "2510.22.0"
+      "@ax/sdk": "2510.22.1"
     },
     "catalogs": {
-      "@ax/simatic-ax": "2510.22.0"
+      "@ax/simatic-ax": "2510.22.1"
     }
   },
   "packages": {
@@ -405,9 +405,9 @@
     },
     "@ax/sdk": {
       "name": "@ax/sdk",
-      "version": "2510.22.0",
-      "integrity": "sha512-29lmisChvqhqU3yGErgK8S4kPsjU0lkVCnW/bQXiqqIBFT4ALvt4eADJucXc9CdvyvO/vdEmopSppHrL6tTXJQ==",
-      "resolved": "https://registry.simatic-ax.siemens.io/@ax/sdk/-/sdk-2510.22.0.tgz",
+      "version": "2510.22.1",
+      "integrity": "sha512-6W2nCsmF+zPsw+uGHT5Yp6XIbVgIglcfb2q+eyVC6uP4cOufSFDmQUPG67Pd53s23NfBsqQxix7pd8poufSl9Q==",
+      "resolved": "https://registry.simatic-ax.siemens.io/@ax/sdk/-/sdk-2510.22.1.tgz",
       "dependencies": {
         "@ax/apax-build": "2.2.60",
         "@ax/axunitst": "9.7.6",
@@ -424,14 +424,14 @@
         "@ax/simatic-package-tool": "2.0.20",
         "@ax/sld": "3.9.2",
         "@ax/st-lang-contrib-xlad": "1.4.0",
-        "@ax/st-ls": "11.7.50",
+        "@ax/st-ls": "11.7.67",
         "@ax/st-opcua.stc-plugin": "2.1.0",
         "@ax/st-resources.stc-plugin": "4.0.4",
-        "@ax/stc": "11.7.50",
-        "@ax/target-llvm": "11.7.50",
-        "@ax/target-mc7plus": "11.7.50",
+        "@ax/stc": "11.7.67",
+        "@ax/target-llvm": "11.7.67",
+        "@ax/target-mc7plus": "11.7.67",
         "@ax/trace": "3.4.1",
-        "@ax/xlad-service": "1.5.1"
+        "@ax/xlad-service": "1.5.2"
       }
     },
     "@ax/simatic-package-tool": {
@@ -456,9 +456,9 @@
     },
     "@ax/st-docs": {
       "name": "@ax/st-docs",
-      "version": "11.7.50",
-      "integrity": "sha512-UhcBOljC/CyIdR9UATDw88HWK8oFSb5sWdfW9ILWuwWe0CX5KuY1X1alcGNu4Hde3lMwQFThlNEa6RS3PVqFMg==",
-      "resolved": "https://registry.simatic-ax.siemens.io/@ax/st-docs/-/st-docs-11.7.50.tgz",
+      "version": "11.7.67",
+      "integrity": "sha512-rZmwvzdhbvANPlDj5tCErVFg0g+H4IizNGHUiR/hK5XTlohCEXW+jQRUoL/zyvbMrdmHF/sVXa5CWfTyRAMPBQ==",
+      "resolved": "https://registry.simatic-ax.siemens.io/@ax/st-docs/-/st-docs-11.7.67.tgz",
       "dependencies": {}
     },
     "@ax/st-lang-contrib-xlad": {
@@ -470,19 +470,19 @@
     },
     "@ax/st-ls": {
       "name": "@ax/st-ls",
-      "version": "11.7.50",
-      "integrity": "sha512-QPzHLM7mE7uy/HcfJXoJoJCnUuYNDSV++slZq1uTbQFVf8RUleviVwcrf0+nPI92qGDXmQG/U+EWLnfhzDYjEQ==",
-      "resolved": "https://registry.simatic-ax.siemens.io/@ax/st-ls/-/st-ls-11.7.50.tgz",
+      "version": "11.7.67",
+      "integrity": "sha512-QeCoWK5Nsue7WxKv2IxjkQxnhpxxha1qbxh5XFeR8mkN0mhsH8Vb+CbBcNKGXx6ITIEqjTkxW4kX73U17nd3Rg==",
+      "resolved": "https://registry.simatic-ax.siemens.io/@ax/st-ls/-/st-ls-11.7.67.tgz",
       "dependencies": {
-        "@ax/st-ls-linux-x64": "11.7.50",
-        "@ax/st-ls-win-x64": "11.7.50"
+        "@ax/st-ls-linux-x64": "11.7.67",
+        "@ax/st-ls-win-x64": "11.7.67"
       }
     },
     "@ax/st-ls-linux-x64": {
       "name": "@ax/st-ls-linux-x64",
-      "version": "11.7.50",
-      "integrity": "sha512-5SwHHhkPzIGjf+9n5KdJKzm/jsL++aL3r7p/qfBRLiYNZHL9vnBEg2H+HKwFfcMTpgZocRUYYCsDrRC4g7JBIg==",
-      "resolved": "https://registry.simatic-ax.siemens.io/@ax/st-ls-linux-x64/-/st-ls-linux-x64-11.7.50.tgz",
+      "version": "11.7.67",
+      "integrity": "sha512-mwWmQ0X14L9V44ZDR66MvAKc66jZ4ICq2Vgd9KRvBT0Hs5A3mn1HA5rdEL+klWAtOlapHhhjg2EGFCiqJhyuaQ==",
+      "resolved": "https://registry.simatic-ax.siemens.io/@ax/st-ls-linux-x64/-/st-ls-linux-x64-11.7.67.tgz",
       "os": [
         "linux"
       ],
@@ -493,9 +493,9 @@
     },
     "@ax/st-ls-win-x64": {
       "name": "@ax/st-ls-win-x64",
-      "version": "11.7.50",
-      "integrity": "sha512-SkJroMQW23DaPF2n0Lt+V9yIVlJcTIu+irFQn8/Wd53+6UB2l1abDEN05TRUykyhTIiXGEIzgvO4L/vmP7K/tA==",
-      "resolved": "https://registry.simatic-ax.siemens.io/@ax/st-ls-win-x64/-/st-ls-win-x64-11.7.50.tgz",
+      "version": "11.7.67",
+      "integrity": "sha512-lurtWXpRpLN64dScjCcEln5gPqhiE/YpvLJjb1K7wJ+M8J3rKFaA+8fAww5FmLMNzsSi/i1M+z1W0s38QSbbPw==",
+      "resolved": "https://registry.simatic-ax.siemens.io/@ax/st-ls-win-x64/-/st-ls-win-x64-11.7.67.tgz",
       "os": [
         "win32"
       ],
@@ -520,19 +520,19 @@
     },
     "@ax/stc": {
       "name": "@ax/stc",
-      "version": "11.7.50",
-      "integrity": "sha512-Op92M/5Dy/xVdqnYzs0fuidpROFevDb3/9VGkSiuCsoKKOrKOAfKa2fT7RFRWreFbvUP/ZydN43oSKGmvEbMKg==",
-      "resolved": "https://registry.simatic-ax.siemens.io/@ax/stc/-/stc-11.7.50.tgz",
+      "version": "11.7.67",
+      "integrity": "sha512-QEOwlu+O1l7SrkBjiB7C1svKt0hALdPiE0MXpjhH6G6xt8IcDi/CZk14ENFccJQOS7ogBLwADUvyWj6NTu8ytg==",
+      "resolved": "https://registry.simatic-ax.siemens.io/@ax/stc/-/stc-11.7.67.tgz",
       "dependencies": {
-        "@ax/stc-linux-x64": "11.7.50",
-        "@ax/stc-win-x64": "11.7.50"
+        "@ax/stc-linux-x64": "11.7.67",
+        "@ax/stc-win-x64": "11.7.67"
       }
     },
     "@ax/stc-linux-x64": {
       "name": "@ax/stc-linux-x64",
-      "version": "11.7.50",
-      "integrity": "sha512-RfWYU6vFBBT8g23zChGrvjwlYj2Um6aCiB2zzNV0MIPAcVwKcuTnC6mK48KgzQb7rmWUCMns9QH/aksh1uwgNQ==",
-      "resolved": "https://registry.simatic-ax.siemens.io/@ax/stc-linux-x64/-/stc-linux-x64-11.7.50.tgz",
+      "version": "11.7.67",
+      "integrity": "sha512-Me2W9hXsmfzQXgNgd9FaMQV8Ih1f1G18ZQpuykTSwoCPj2jtAnN+FsYqmXH2mvEhmCcQpthjgYEGPiDLHcz0QQ==",
+      "resolved": "https://registry.simatic-ax.siemens.io/@ax/stc-linux-x64/-/stc-linux-x64-11.7.67.tgz",
       "os": [
         "linux"
       ],
@@ -540,14 +540,14 @@
         "x64"
       ],
       "dependencies": {
-        "@ax/st-docs": "11.7.50"
+        "@ax/st-docs": "11.7.67"
       }
     },
     "@ax/stc-win-x64": {
       "name": "@ax/stc-win-x64",
-      "version": "11.7.50",
-      "integrity": "sha512-8P0x7CJBwxFa6GRlu+hpddAbtIGNml/2Lm7JmQ9OsR7sIibQ/teHVR53Ek6A91kaYsJi3PR0cTVD+iMwdcLwZA==",
-      "resolved": "https://registry.simatic-ax.siemens.io/@ax/stc-win-x64/-/stc-win-x64-11.7.50.tgz",
+      "version": "11.7.67",
+      "integrity": "sha512-r+9aiar81D78R9gPwksFuF2zDhXn3ouGaaRqNliF8hc2ANHAkd2c8C8fwooN3PtIEqNqgK2nmcHwTwRTsUxnCQ==",
+      "resolved": "https://registry.simatic-ax.siemens.io/@ax/stc-win-x64/-/stc-win-x64-11.7.67.tgz",
       "os": [
         "win32"
       ],
@@ -555,56 +555,56 @@
         "x64"
       ],
       "dependencies": {
-        "@ax/st-docs": "11.7.50"
+        "@ax/st-docs": "11.7.67"
       }
     },
     "@ax/system-conversion": {
       "name": "@ax/system-conversion",
-      "version": "10.4.66",
-      "integrity": "sha512-giiPq/Ye4P5q93l+VdijKHizoAjzaiKby0X+j4Hz+PIzZ50yhpL4mITw2xDRMwPF51VWH5yc9/+pdhqm9GqpqA==",
-      "resolved": "https://registry.simatic-ax.siemens.io/@ax/system-conversion/-/system-conversion-10.4.66.tgz",
+      "version": "10.5.2",
+      "integrity": "sha512-lEFCVFKzqsuLyo857xQTtrwS6ngpfGN34xYHWPaPN5OEJlKfvDnPKqPXgJawAVjNborXYVucyMa4DXz495qFJQ==",
+      "resolved": "https://registry.simatic-ax.siemens.io/@ax/system-conversion/-/system-conversion-10.5.2.tgz",
       "dependencies": {}
     },
     "@ax/system-datetime": {
       "name": "@ax/system-datetime",
-      "version": "10.4.66",
-      "integrity": "sha512-Jilix9GRivWDxxCxQDQxxlYE/+xHTwdJgO9TLvoBRo1kTTeM484zj6i08mFPF6lLFeMYL+HfYlp1tnx99HrkMA==",
-      "resolved": "https://registry.simatic-ax.siemens.io/@ax/system-datetime/-/system-datetime-10.4.66.tgz",
+      "version": "10.5.2",
+      "integrity": "sha512-G6Bukh8tmhc+4p/zXW9rhTyYLm0uT4uuob7/N2gmpRhxF2XCH6nSDbgCOZaUAD1+M1gO+GDDevUHadg2EEDsIw==",
+      "resolved": "https://registry.simatic-ax.siemens.io/@ax/system-datetime/-/system-datetime-10.5.2.tgz",
       "dependencies": {}
     },
     "@ax/system-math": {
       "name": "@ax/system-math",
-      "version": "10.4.66",
-      "integrity": "sha512-H7zYfCgjxFxSX1xArphN+qjPbpDEX4YAhNpMVSNlOSaYJcID+GpMENLZa/jgzPFshLaax1RFrXSvSII3v89LFQ==",
-      "resolved": "https://registry.simatic-ax.siemens.io/@ax/system-math/-/system-math-10.4.66.tgz",
+      "version": "10.5.2",
+      "integrity": "sha512-UDrcbcc5/ubSRgLVqpd6Xlfdk1QrCdt//t+ULDJnntkr4mK9jI2zX0fervVe9vRUv6njTIfwxqSxDpdIHhsNQg==",
+      "resolved": "https://registry.simatic-ax.siemens.io/@ax/system-math/-/system-math-10.5.2.tgz",
       "dependencies": {}
     },
     "@ax/system-strings": {
       "name": "@ax/system-strings",
-      "version": "10.4.66",
-      "integrity": "sha512-Qs+TPsg1Il+cvD6aN09xivm+N29oAWeqsnf5kqmOEs+2FL7Y6rEkEyKjv48++QplmsswymzzWw23mU9Cjuf/lg==",
-      "resolved": "https://registry.simatic-ax.siemens.io/@ax/system-strings/-/system-strings-10.4.66.tgz",
+      "version": "10.5.2",
+      "integrity": "sha512-CALQD7GJBagMcDzuE3nOF9RlBh63f8iOsMCK2TQ5LVls7PRej7s1+t7TRsNI0y4IoYYLgxgFGMkmR8LST6nllA==",
+      "resolved": "https://registry.simatic-ax.siemens.io/@ax/system-strings/-/system-strings-10.5.2.tgz",
       "dependencies": {
-        "@ax/system-conversion": "^10.4.66",
-        "@ax/system-datetime": "^10.4.66",
-        "@ax/system-math": "^10.4.66"
+        "@ax/system-conversion": "^10.5.2",
+        "@ax/system-datetime": "^10.5.2",
+        "@ax/system-math": "^10.5.2"
       }
     },
     "@ax/target-llvm": {
       "name": "@ax/target-llvm",
-      "version": "11.7.50",
-      "integrity": "sha512-V09q9HQL3y1nvh7FvyodARASrEhEf6+wrPkqfdwzEIRzDVspBpuLWShvTCtosvmwj/bs8ApGay52Do+EvjT60w==",
-      "resolved": "https://registry.simatic-ax.siemens.io/@ax/target-llvm/-/target-llvm-11.7.50.tgz",
+      "version": "11.7.67",
+      "integrity": "sha512-Lz6KnbYw/5/RtF7v30ByZrvFwnBkapzivHQ4UV0uNh6S1HmbqM1CQ+ldTb8oCLqsalgJzGayY85qHGUtaJjueg==",
+      "resolved": "https://registry.simatic-ax.siemens.io/@ax/target-llvm/-/target-llvm-11.7.67.tgz",
       "dependencies": {
-        "@ax/target-llvm-linux-x64": "11.7.50",
-        "@ax/target-llvm-win-x64": "11.7.50"
+        "@ax/target-llvm-linux-x64": "11.7.67",
+        "@ax/target-llvm-win-x64": "11.7.67"
       }
     },
     "@ax/target-llvm-linux-x64": {
       "name": "@ax/target-llvm-linux-x64",
-      "version": "11.7.50",
-      "integrity": "sha512-DAHlxsOoHVeYNFxr/AWRe2s+7EklLCHM9pRDsCTeLlALvMP0bDjWA+AN0wAM3F1Y/IiDqMwNNeHQ5VwoCbRmUA==",
-      "resolved": "https://registry.simatic-ax.siemens.io/@ax/target-llvm-linux-x64/-/target-llvm-linux-x64-11.7.50.tgz",
+      "version": "11.7.67",
+      "integrity": "sha512-tAm+Pi/N3WgQBJbRXweG9S6VE9Wse9Zdf0w3+/gsmcE3nvT0I6Yl24Ylh2yoG/AoDloM11wPgCYqxZYX5r1agg==",
+      "resolved": "https://registry.simatic-ax.siemens.io/@ax/target-llvm-linux-x64/-/target-llvm-linux-x64-11.7.67.tgz",
       "os": [
         "linux"
       ],
@@ -615,9 +615,9 @@
     },
     "@ax/target-llvm-win-x64": {
       "name": "@ax/target-llvm-win-x64",
-      "version": "11.7.50",
-      "integrity": "sha512-75jjViJRs7RwHF9L2vGaVrHhYWU0lyqmFzZtlKrkQ0BX+Q/4gnFTRqOU0oiobJIEpO4wKr9s/rG/ki7S3bWYcA==",
-      "resolved": "https://registry.simatic-ax.siemens.io/@ax/target-llvm-win-x64/-/target-llvm-win-x64-11.7.50.tgz",
+      "version": "11.7.67",
+      "integrity": "sha512-uIWTLzsAWWM00XuwacH1nk5XS/WNm9hm8wOz3L2o9l0HRjo+mM25+1t0bVGA/2XVNHvG9yDOuNzjUbd51CS2TA==",
+      "resolved": "https://registry.simatic-ax.siemens.io/@ax/target-llvm-win-x64/-/target-llvm-win-x64-11.7.67.tgz",
       "os": [
         "win32"
       ],
@@ -628,19 +628,19 @@
     },
     "@ax/target-mc7plus": {
       "name": "@ax/target-mc7plus",
-      "version": "11.7.50",
-      "integrity": "sha512-PfN7kWeE+CAnVJmPrfmjsrLAtyuK/F6kqv2hHRm3QCD2mPZloFtVaOev/RGA1R1BBLqxVFNGdF278aPMxM1NmQ==",
-      "resolved": "https://registry.simatic-ax.siemens.io/@ax/target-mc7plus/-/target-mc7plus-11.7.50.tgz",
+      "version": "11.7.67",
+      "integrity": "sha512-JMkrqlNCpOnl3XwGK0RwuVrNnKpnxPLcedNJ3T4gS0it5YlxdrQOfabm6B7BQMuappueZWxC9QP4e2mmdM32Sg==",
+      "resolved": "https://registry.simatic-ax.siemens.io/@ax/target-mc7plus/-/target-mc7plus-11.7.67.tgz",
       "dependencies": {
-        "@ax/target-mc7plus-linux-x64": "11.7.50",
-        "@ax/target-mc7plus-win-x64": "11.7.50"
+        "@ax/target-mc7plus-linux-x64": "11.7.67",
+        "@ax/target-mc7plus-win-x64": "11.7.67"
       }
     },
     "@ax/target-mc7plus-linux-x64": {
       "name": "@ax/target-mc7plus-linux-x64",
-      "version": "11.7.50",
-      "integrity": "sha512-b7InPDFH3ssQ7ZwPZc1k4CDYDbm/CVTue1AVZXeYz107opB6tQDK32ivUrsjBiCCFM6pN8mOTEGzxe5K7PydVw==",
-      "resolved": "https://registry.simatic-ax.siemens.io/@ax/target-mc7plus-linux-x64/-/target-mc7plus-linux-x64-11.7.50.tgz",
+      "version": "11.7.67",
+      "integrity": "sha512-42QxQNneb2TTcBxwFCUI9w+PRHoNrwNwScDF/sZHJtphWjYNcVYdkPNr8oMIxcqFPzgL/zSpCth9gOoqvZYG+Q==",
+      "resolved": "https://registry.simatic-ax.siemens.io/@ax/target-mc7plus-linux-x64/-/target-mc7plus-linux-x64-11.7.67.tgz",
       "os": [
         "linux"
       ],
@@ -651,9 +651,9 @@
     },
     "@ax/target-mc7plus-win-x64": {
       "name": "@ax/target-mc7plus-win-x64",
-      "version": "11.7.50",
-      "integrity": "sha512-IHvJK7x3RipkXw8IHPbAi8n/bNv7rOuM5xjq/2nCb5stREnnFxSnqdF7b//P3Sk+RzqJThkqlabl0Cvms9gHCw==",
-      "resolved": "https://registry.simatic-ax.siemens.io/@ax/target-mc7plus-win-x64/-/target-mc7plus-win-x64-11.7.50.tgz",
+      "version": "11.7.67",
+      "integrity": "sha512-jRjN4fxCkZtyYr7/ghMeUxK5Jgngm0aTjQFiZjMebhmHEu8ww191qdwL0pEKv7LUdpPXDRcoTuHDWWx8bjkaqQ==",
+      "resolved": "https://registry.simatic-ax.siemens.io/@ax/target-mc7plus-win-x64/-/target-mc7plus-win-x64-11.7.67.tgz",
       "os": [
         "win32"
       ],
@@ -708,9 +708,9 @@
     },
     "@ax/xlad-service": {
       "name": "@ax/xlad-service",
-      "version": "1.5.1",
-      "integrity": "sha512-dNiea0KAt5iTSveciAURCMVAVl+8J4CSAR1r1CIT3v/4/1mJ1jgLVbUPpg9EYsiFx8H/BxWZ4j1Ex/H6wJkkSg==",
-      "resolved": "https://registry.simatic-ax.siemens.io/@ax/xlad-service/-/xlad-service-1.5.1.tgz",
+      "version": "1.5.2",
+      "integrity": "sha512-1pwLJIt1tLHtvbryeGvTbQdpSk2YvXG4VZmtAladr6K7S1YEZX8gSv3AE+eYgBeFCm3fMGGiOq9WwSTJLR2Zmw==",
+      "resolved": "https://registry.simatic-ax.siemens.io/@ax/xlad-service/-/xlad-service-1.5.2.tgz",
       "dependencies": {}
     }
   },
@@ -718,9 +718,9 @@
   "catalogs": {
     "@ax/simatic-ax": {
       "name": "@ax/simatic-ax",
-      "version": "2510.22.0",
-      "integrity": "sha512-EdvtWssKLT+miYqYxe8tTxJknaQPBuWLkAwpnF+avrRv4bKtBaxy29YqOyQ+vLBjKJpQkWYyRRzQVnm2nz1UlA==",
-      "resolved": "https://registry.simatic-ax.siemens.io/@ax/simatic-ax/-/simatic-ax-2510.22.0.tgz",
+      "version": "2510.22.1",
+      "integrity": "sha512-uPOby+U4UEoa62IyOo6syzE94SVWQDLv3otf4zSADfnymLx6cF7VCo00N6BkDSD2zVge085gclBYetGfVy2X8w==",
+      "resolved": "https://registry.simatic-ax.siemens.io/@ax/simatic-ax/-/simatic-ax-2510.22.1.tgz",
       "dependencies": {},
       "catalogDependencies": {
         "@ax/apax-build": "2.2.60",
@@ -746,17 +746,17 @@
         "@ax/plc-web-app-manager": "1.3.0",
         "@ax/sdb": "1.15.85",
         "@ax/simatic-alarming": "5.2.0",
-        "@ax/simatic-clocks": "11.0.116",
-        "@ax/simatic-communication": "11.0.2",
-        "@ax/simatic-crypto": "4.0.40",
-        "@ax/simatic-diagnostics": "5.1.34",
-        "@ax/simatic-diagnostics-hardware": "11.0.0",
-        "@ax/simatic-distributedio": "11.1.9",
-        "@ax/simatic-fileaccess": "10.0.66",
-        "@ax/simatic-hardware-utilities": "6.0.66",
-        "@ax/simatic-memoryaccess": "6.0.66",
-        "@ax/simatic-modbusrtu": "4.0.59",
-        "@ax/simatic-modbustcp": "1.0.166",
+        "@ax/simatic-clocks": "11.1.3",
+        "@ax/simatic-communication": "11.1.0",
+        "@ax/simatic-crypto": "4.1.2",
+        "@ax/simatic-diagnostics": "5.2.4",
+        "@ax/simatic-diagnostics-hardware": "11.2.0",
+        "@ax/simatic-distributedio": "11.2.6",
+        "@ax/simatic-fileaccess": "10.1.4",
+        "@ax/simatic-hardware-utilities": "6.1.2",
+        "@ax/simatic-memoryaccess": "6.1.2",
+        "@ax/simatic-modbusrtu": "4.1.2",
+        "@ax/simatic-modbustcp": "1.1.3",
         "@ax/simatic-motioncontrol-native-v10": "10.1.8",
         "@ax/simatic-motioncontrol-native-v5": "10.1.8",
         "@ax/simatic-motioncontrol-native-v6": "10.1.8",
@@ -772,36 +772,36 @@
         "@ax/simatic-motioncontrol-v9": "10.1.8",
         "@ax/simatic-motioncontrol-v9-mocking": "10.1.8",
         "@ax/simatic-package-tool": "2.0.20",
-        "@ax/simatic-pointtopoint": "4.0.54",
+        "@ax/simatic-pointtopoint": "4.1.3",
         "@ax/simatic-tasks": "11.0.2",
-        "@ax/simatic-technology-objects": "4.0.43",
+        "@ax/simatic-technology-objects": "4.1.3",
         "@ax/sld": "3.9.2",
         "@ax/st-lang-contrib-xlad": "1.4.0",
-        "@ax/st-ls": "11.7.50",
+        "@ax/st-ls": "11.7.67",
         "@ax/st-opcua.stc-plugin": "2.1.0",
         "@ax/st-resources.stc-plugin": "4.0.4",
-        "@ax/stc": "11.7.50",
-        "@ax/system": "10.4.66",
-        "@ax/system-bistable": "10.4.66",
-        "@ax/system-bitaccess": "10.4.66",
-        "@ax/system-conversion": "10.4.66",
-        "@ax/system-counters": "10.4.66",
-        "@ax/system-data": "10.4.66",
-        "@ax/system-datetime": "10.4.66",
-        "@ax/system-edgedetection": "10.4.66",
-        "@ax/system-fastmath": "10.4.66",
-        "@ax/system-math": "10.4.66",
-        "@ax/system-selection": "10.4.66",
-        "@ax/system-serde": "10.4.66",
-        "@ax/system-strings": "10.4.66",
-        "@ax/system-timer": "10.4.66",
-        "@ax/target-llvm": "11.7.50",
-        "@ax/target-mc7plus": "11.7.50",
+        "@ax/stc": "11.7.67",
+        "@ax/system": "10.5.2",
+        "@ax/system-bistable": "10.5.2",
+        "@ax/system-bitaccess": "10.5.2",
+        "@ax/system-conversion": "10.5.2",
+        "@ax/system-counters": "10.5.2",
+        "@ax/system-data": "10.5.2",
+        "@ax/system-datetime": "10.5.2",
+        "@ax/system-edgedetection": "10.5.2",
+        "@ax/system-fastmath": "10.5.2",
+        "@ax/system-math": "10.5.2",
+        "@ax/system-selection": "10.5.2",
+        "@ax/system-serde": "10.5.2",
+        "@ax/system-strings": "10.5.2",
+        "@ax/system-timer": "10.5.2",
+        "@ax/target-llvm": "11.7.67",
+        "@ax/target-mc7plus": "11.7.67",
         "@ax/tia2st": "4.3.8",
         "@ax/trace": "3.4.1",
         "@ax/trace-st-ls-plugin": "1.0.0",
-        "@ax/xlad-service": "1.5.1",
-        "@ax/sdk": "2510.22.0"
+        "@ax/xlad-service": "1.5.2",
+        "@ax/sdk": "2510.22.1"
       },
       "denylist": [
         "@ax-as/axunit",
@@ -880,21 +880,10 @@
         "@ax-mc/s7-motioncontrol-v7-lib",
         "@ax-mc/s7-motioncontrol-v8-lib",
         "@ax-mc/s7-motioncontrol-v9-lib",
+        "@ax/automation-whisperer",
         "@ax/hw-sdc-pnapp",
         "@ax/performance-info",
         "@ax/plcopen-xml",
-        "@ax/simatic-1500-motioncontrol-native-v5",
-        "@ax/simatic-1500-motioncontrol-native-v6",
-        "@ax/simatic-1500-motioncontrol-native-v7",
-        "@ax/simatic-1500-motioncontrol-native-v8",
-        "@ax/simatic-1500-motioncontrol-native-v9",
-        "@ax/simatic-1500-motioncontrol-v7",
-        "@ax/simatic-1500-motioncontrol-v7-mocking",
-        "@ax/simatic-1500-motioncontrol-v8",
-        "@ax/simatic-1500-motioncontrol-v8-mocking",
-        "@ax/simatic-1500-motioncontrol-v9",
-        "@ax/simatic-1500-motioncontrol-v9-mocking",
-        "@ax/simatic-1500-tasks",
         "@ue/code.elements",
         "@ue/codesupportsnippets-hmiscada-v20.0.0.0",
         "@ue/codesupportsnippets-hmiscada-v20.0.0.2",
