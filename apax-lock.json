@@ -1,11 +1,11 @@
 {
   "name": "ae-debugging",
-  "version": "3.0.0",
+  "version": "4.0.0",
   "lockFileVersion": "2",
   "installStrategy": "strict",
   "root": {
     "name": "ae-debugging",
-    "version": "3.0.0",
+    "version": "4.0.0",
     "devDependencies": {
       "@ax-as/s7-sdk": "2610.1.0"
     },
