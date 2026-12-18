@@ -1,0 +1,7 @@
+MakeConfiguration:
+  - Name: default
+    Type: app
+    Targets:
+      - s7
+    StCompiler:
+      Debug: true

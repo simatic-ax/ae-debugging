@@ -13,5 +13,6 @@ files:
   - ax-sdb-example.cer
   - apax-lock.json
   - apax.yml
+  - make.yml
   - README.md
   - LICENSE.md
